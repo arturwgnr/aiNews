@@ -1,0 +1,340 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container principal */
+.landing {
+  max-width: 1200px;
+  width: 100%;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Header */
+.landing-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.landing-header p {
+  font-size: 1.2rem;
+  color: #d9d9d9;
+  margin-bottom: 2rem;
+}
+
+/* Hero */
+.landing-hero {
+  margin: 3rem 0;
+}
+
+.hero-content h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.cta-button {
+  padding: 0.8rem 2rem;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #66baea, #4b54a2);
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+
+.cta-button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(120deg, #73c4f3, #5760b6);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Features */
+.landing-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  margin: 3rem 0;
+}
+
+.feature {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 1.5rem;
+  backdrop-filter: blur(4px);
+  transition: 0.4s ease;
+}
+
+.feature:hover {
+  background: rgba(255, 255, 255, 0.123);
+  transform: scale(1.04);
+}
+
+/* News page */
+.news-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  color: #fff;
+}
+
+/* Header */
+.news-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.news-header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.news-header p {
+  color: #d9d9d9;
+  font-size: 1rem;
+}
+
+/* Loading & Error */
+.news-loading,
+.news-error {
+  text-align: center;
+  margin: 2rem 0;
+  font-size: 1.1rem;
+}
+
+.news-error {
+  color: #ff6b6b;
+}
+
+/* News list */
+.news-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Card */
+.news-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1.5rem;
+  border-radius: 12px;
+  backdrop-filter: blur(4px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-5px);
+}
+
+.news-card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+}
+
+.news-card p {
+  font-size: 0.95rem;
+  margin-bottom: 1.2rem;
+  color: #d9d9d9;
+}
+
+/* Actions */
+.news-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.news-actions a {
+  color: #4cc9f0;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.news-actions a:hover {
+  text-decoration: underline;
+}
+
+.fav-button {
+  padding: 0.4rem 1rem;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.fav-button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #738ffe, #8e5ec9);
+}
+
+/* Page */
+.favourites-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  color: #fff;
+}
+
+/* Header */
+.favourites-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.favourites-header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.favourites-header p {
+  color: #d9d9d9;
+  font-size: 1rem;
+}
+
+/* Empty state */
+.favourites-empty {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #bbb;
+  margin: 3rem 0;
+}
+
+/* List */
+.favourites-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Card */
+.favourites-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1.5rem;
+  border-radius: 12px;
+  backdrop-filter: blur(4px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease;
+}
+
+.favourites-card:hover {
+  transform: translateY(-5px);
+}
+
+.favourites-card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+}
+
+.favourites-card p {
+  font-size: 0.95rem;
+  margin-bottom: 1.2rem;
+  color: #d9d9d9;
+}
+
+/* Actions */
+.favourites-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.favourites-actions a {
+  color: #4cc9f0;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.favourites-actions a:hover {
+  text-decoration: underline;
+}
+
+.remove-button {
+  padding: 0.4rem 1rem;
+  border: none;
+  border-radius: 20px;
+  background: #ee1d1d;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.remove-button:hover {
+  transform: scale(1.05);
+  background: #f03434;
+}
+
+/* Buttons in header */
+.news-buttons {
+  margin-top: 1rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.favourites-button,
+.back-button {
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+/* Favourites button */
+.favourites-button {
+  background: linear-gradient(90deg, #667eea, #764ba2);
+}
+.favourites-button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #738ffe, #8e5ec9);
+}
+
+/* Back button */
+.back-button {
+  background: #444;
+}
+.back-button:hover {
+  transform: scale(1.05);
+  background: #666;
+}
+
+/* Fav button (per card) */
+.fav-button {
+  padding: 0.4rem 1rem;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #73bffe, #9e5ec9);
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Animation on click */
+.fav-button:active {
+  transform: scale(1.2);
+  box-shadow: 0 0 12px rgba(67, 233, 123, 0.7);
+}
